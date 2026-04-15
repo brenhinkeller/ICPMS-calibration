@@ -1,0 +1,530 @@
+{
+    "element": [
+        {
+            "proton_number": 11,
+            "concentration_ppm": 101635.12933790608,
+            "concentration_ppm_stdev": 3338.380160734141,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Na"
+        },
+        {
+            "proton_number": 13,
+            "concentration_ppm": 10532.21284150266,
+            "concentration_ppm_stdev": 235.51933238536097,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Al"
+        },
+        {
+            "proton_number": 14,
+            "concentration_ppm": 338891.6165970408,
+            "concentration_ppm_stdev": 1636.0284939167486,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Si"
+        },
+        {
+            "proton_number": 20,
+            "concentration_ppm": 84334.1120245377,
+            "concentration_ppm_stdev": 357.34793230736307,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Ca"
+        },
+        {
+            "proton_number": 3,
+            "concentration_ppm": 0.895,
+            "concentration_ppm_stdev": 0.0295,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Li"
+        },
+        {
+            "proton_number": 4,
+            "concentration_ppm": 0.028,
+            "concentration_ppm_stdev": 0.0125,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Be"
+        },
+        {
+            "proton_number": 5,
+            "concentration_ppm": 0.94,
+            "concentration_ppm_stdev": 0.235,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "B"
+        },
+        {
+            "proton_number": 12,
+            "concentration_ppm": 34.7,
+            "concentration_ppm_stdev": 1.4,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Mg"
+        },
+        {
+            "proton_number": 15,
+            "concentration_ppm": 13.0,
+            "concentration_ppm_stdev": 5.0,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "P"
+        },
+        {
+            "proton_number": 19,
+            "concentration_ppm": 29.0,
+            "concentration_ppm_stdev": 0.5,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "K"
+        },
+        {
+            "proton_number": 21,
+            "concentration_ppm": 0.026,
+            "concentration_ppm_stdev": 0.0,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Sc"
+        },
+        {
+            "proton_number": 22,
+            "concentration_ppm": 2.65,
+            "concentration_ppm_stdev": 0.145,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Ti"
+        },
+        {
+            "proton_number": 23,
+            "concentration_ppm": 0.228,
+            "concentration_ppm_stdev": 0.0075,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "V"
+        },
+        {
+            "proton_number": 24,
+            "concentration_ppm": 0.4,
+            "concentration_ppm_stdev": 0.065,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Cr"
+        },
+        {
+            "proton_number": 25,
+            "concentration_ppm": 0.609,
+            "concentration_ppm_stdev": 0.0135,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Mn"
+        },
+        {
+            "proton_number": 26,
+            "concentration_ppm": 16.0,
+            "concentration_ppm_stdev": 4.0,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Fe"
+        },
+        {
+            "proton_number": 27,
+            "concentration_ppm": 0.051,
+            "concentration_ppm_stdev": 0.008,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Co"
+        },
+        {
+            "proton_number": 28,
+            "concentration_ppm": 0.435,
+            "concentration_ppm_stdev": 0.05,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Ni"
+        },
+        {
+            "proton_number": 29,
+            "concentration_ppm": 0.7,
+            "concentration_ppm_stdev": 0.15,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Cu"
+        },
+        {
+            "proton_number": 30,
+            "concentration_ppm": 1.33,
+            "concentration_ppm_stdev": 0.135,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Zn"
+        },
+        {
+            "proton_number": 31,
+            "concentration_ppm": 0.5,
+            "concentration_ppm_stdev": 0.065,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Ga"
+        },
+        {
+            "proton_number": 32,
+            "concentration_ppm": 0.283,
+            "concentration_ppm_stdev": 0.0195,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Ge"
+        },
+        {
+            "proton_number": 33,
+            "concentration_ppm": 0.2,
+            "concentration_ppm_stdev": 0.0,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "As"
+        },
+        {
+            "proton_number": 34,
+            "concentration_ppm": 0.22,
+            "concentration_ppm_stdev": 0.0,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Se"
+        },
+        {
+            "proton_number": 37,
+            "concentration_ppm": 0.104,
+            "concentration_ppm_stdev": 0.002,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Rb"
+        },
+        {
+            "proton_number": 38,
+            "concentration_ppm": 41.72,
+            "concentration_ppm_stdev": 0.025,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Sr"
+        },
+        {
+            "proton_number": 39,
+            "concentration_ppm": 0.0288,
+            "concentration_ppm_stdev": 0.0012,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Y"
+        },
+        {
+            "proton_number": 40,
+            "concentration_ppm": 0.0951,
+            "concentration_ppm_stdev": 0.004,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Zr"
+        },
+        {
+            "proton_number": 41,
+            "concentration_ppm": 0.0194,
+            "concentration_ppm_stdev": 0.00075,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Nb"
+        },
+        {
+            "proton_number": 42,
+            "concentration_ppm": 0.0879,
+            "concentration_ppm_stdev": 0.0065,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Mo"
+        },
+        {
+            "proton_number": 45,
+            "concentration_ppm": 0.98,
+            "concentration_ppm_stdev": 0.17,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Rh"
+        },
+        {
+            "proton_number": 46,
+            "concentration_ppm": 1.77,
+            "concentration_ppm_stdev": 0.065,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Pd"
+        },
+        {
+            "proton_number": 47,
+            "concentration_ppm": 0.048,
+            "concentration_ppm_stdev": 0.01,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Ag"
+        },
+        {
+            "proton_number": 48,
+            "concentration_ppm": 0.036,
+            "concentration_ppm_stdev": 0.0,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Cd"
+        },
+        {
+            "proton_number": 49,
+            "concentration_ppm": 0.0302,
+            "concentration_ppm_stdev": 0.00175,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "In"
+        },
+        {
+            "proton_number": 50,
+            "concentration_ppm": 1.18,
+            "concentration_ppm_stdev": 0.04,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Sn"
+        },
+        {
+            "proton_number": 51,
+            "concentration_ppm": 0.076,
+            "concentration_ppm_stdev": 0.004,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Sb"
+        },
+        {
+            "proton_number": 55,
+            "concentration_ppm": 0.027,
+            "concentration_ppm_stdev": 0.001,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Cs"
+        },
+        {
+            "proton_number": 56,
+            "concentration_ppm": 2.31,
+            "concentration_ppm_stdev": 0.06,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Ba"
+        },
+        {
+            "proton_number": 57,
+            "concentration_ppm": 0.0298,
+            "concentration_ppm_stdev": 0.0016,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "La"
+        },
+        {
+            "proton_number": 58,
+            "concentration_ppm": 0.0292,
+            "concentration_ppm_stdev": 0.00055,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Ce"
+        },
+        {
+            "proton_number": 59,
+            "concentration_ppm": 0.015,
+            "concentration_ppm_stdev": 0.00045,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Pr"
+        },
+        {
+            "proton_number": 60,
+            "concentration_ppm": 0.0227,
+            "concentration_ppm_stdev": 0.00155,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Nd"
+        },
+        {
+            "proton_number": 62,
+            "concentration_ppm": 0.0164,
+            "concentration_ppm_stdev": 0.00145,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Sm"
+        },
+        {
+            "proton_number": 63,
+            "concentration_ppm": 0.0146,
+            "concentration_ppm_stdev": 0.00035,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Eu"
+        },
+        {
+            "proton_number": 64,
+            "concentration_ppm": 0.0162,
+            "concentration_ppm_stdev": 0.0012,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Gd"
+        },
+        {
+            "proton_number": 65,
+            "concentration_ppm": 0.0145,
+            "concentration_ppm_stdev": 0.00105,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Tb"
+        },
+        {
+            "proton_number": 66,
+            "concentration_ppm": 0.0173,
+            "concentration_ppm_stdev": 0.0007,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Dy"
+        },
+        {
+            "proton_number": 67,
+            "concentration_ppm": 0.0169,
+            "concentration_ppm_stdev": 0.00155,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Ho"
+        },
+        {
+            "proton_number": 68,
+            "concentration_ppm": 0.0157,
+            "concentration_ppm_stdev": 0.00065,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Er"
+        },
+        {
+            "proton_number": 69,
+            "concentration_ppm": 0.0144,
+            "concentration_ppm_stdev": 0.0006,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Tm"
+        },
+        {
+            "proton_number": 70,
+            "concentration_ppm": 0.0171,
+            "concentration_ppm_stdev": 0.00115,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Yb"
+        },
+        {
+            "proton_number": 71,
+            "concentration_ppm": 0.0145,
+            "concentration_ppm_stdev": 0.001,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Lu"
+        },
+        {
+            "proton_number": 72,
+            "concentration_ppm": 0.0154,
+            "concentration_ppm_stdev": 0.0009,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Hf"
+        },
+        {
+            "proton_number": 73,
+            "concentration_ppm": 0.0299,
+            "concentration_ppm_stdev": 0.00275,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Ta"
+        },
+        {
+            "proton_number": 74,
+            "concentration_ppm": 0.043,
+            "concentration_ppm_stdev": 0.002,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "W"
+        },
+        {
+            "proton_number": 75,
+            "concentration_ppm": 0.0036,
+            "concentration_ppm_stdev": 0.00065,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Re"
+        },
+        {
+            "proton_number": 78,
+            "concentration_ppm": 1.77,
+            "concentration_ppm_stdev": 0.125,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Pt"
+        },
+        {
+            "proton_number": 79,
+            "concentration_ppm": 0.189,
+            "concentration_ppm_stdev": 0.012,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Au"
+        },
+        {
+            "proton_number": 81,
+            "concentration_ppm": 0.0081,
+            "concentration_ppm_stdev": 0.0006,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Tl"
+        },
+        {
+            "proton_number": 82,
+            "concentration_ppm": 1.85,
+            "concentration_ppm_stdev": 0.02,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Pb"
+        },
+        {
+            "proton_number": 83,
+            "concentration_ppm": 0.021,
+            "concentration_ppm_stdev": 0.003,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Bi"
+        },
+        {
+            "proton_number": 90,
+            "concentration_ppm": 0.0252,
+            "concentration_ppm_stdev": 0.0035,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "Th"
+        },
+        {
+            "proton_number": 92,
+            "concentration_ppm": 0.0721,
+            "concentration_ppm_stdev": 0.00065,
+            "heterogeneity": 0.0,
+            "notes": "",
+            "label": "U"
+        }
+    ],
+    "isotopic_ratio": [],
+    "isotopic_abundance": [],
+    "nuclide_ratio": [],
+    "long_name": "NIST NISTSRM616: GeoReM preferred Values",
+    "identifier": "NISTSRM616",
+    "database_identifier": "GeoReM 5211",
+    "matrix_class": "Silicates (09)",
+    "206pb238u_age": 100,
+    "206pb238u_age_sigma": 0.0,
+    "created": "2026-02-25T10:17:41",
+    "last_modified": "2026-02-25T10:17:41",
+    "global_comment": "GeoReM preferred Values; Jochum et al 2011 (Max-Planck-Institut fuer Chemie); Updated (9/2020); Thanks to all the work of the past and present GeoReM Team of Dr. Klaus Peter Jochum and the collaborators which contributed to the database.",
+    "url": "",
+    "database_name": ""
+}
