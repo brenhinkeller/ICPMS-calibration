@@ -1,10 +1,16 @@
+## --- Load required packages
+
 using JSON3, StatGeochemBase, Isoplot, Measurements
 using Plots
 
-## Read standards
+## --- Import standards
+
+# Names as they appear in standard json files
 standardfilenames = ["NISTSRM616", "NISTSRM614", "NISTSRM612", "NISTSRM610",]
+# Names as they appear in CSV input files
 standardnames = ["NIST616", "NIST614", "NIST612", "NIST610",]
 
+# Parse NIST standards into dictionary-of-dictionaries
 standards = Dict{String,Dict{String,Float64}}()
 for i in eachindex(standardfilenames)
     d = Dict{String,Float64}()
@@ -25,44 +31,51 @@ end
 
 ## --- Read data file
 
+# Import dataset as a NamedTuple
 ds = importdataset("20260212_JGordon_DATA.csv", importas=:Tuple)
 
+# Names of all columns containing data in counts per second (CPS) for each element
 dselements_cps = filter(x->(contains(String(x), "CPS") & !contains(String(x), "_Error")), keys(ds))
 dselements_cps_sigma = filter(x->(contains(String(x), "CPS") & contains(String(x), "_Error")), keys(ds))
 
+# Names of all columns containing data in parts per million by weight (PPM) for each element
 dselements_ppm = filter(x->(contains(String(x), "ppm") & !contains(String(x), "_Error") & !contains(String(x), "_LOD")), keys(ds))
 dselements_ppm_sigma = filter(x->(contains(String(x), "ppm") & contains(String(x), "_Error")), keys(ds))
 dselements_ppm_lod = filter(x->(contains(String(x), "ppm") & contains(String(x), "_LOD")), keys(ds))
 
-nistelements = replace.(String.(dselements_cps), r"[0-9]*_CPS"=>"")
+# Just the base names of each element
+elements = replace.(String.(dselements_cps), r"[0-9]*_CPS"=>"")
 
 standardrows = contains.(ds.Spot_ID, "NIST")
 standardIDs = ds.Spot_ID[standardrows] .|> s -> s[3:end-2]
 
-## --- Plot one element
+## --- Plot and calibrate all elements
 
-# elementindex = 24
-
+# loop through each element
 for elementindex in eachindex(dselements_cps)
 
+    # Relevant element names
     dse = dselements_cps[elementindex]
     dse_sigma = dselements_cps_sigma[elementindex]
     dse_ppm = dselements_ppm[elementindex]
     dse_ppm_sigma = dselements_ppm_sigma[elementindex]
     dse_ppm_lod = dselements_ppm_lod[elementindex]
-    ne = nistelements[elementindex]
+    ne = elements[elementindex]
 
+    # Y-axis of calibration line: Concentrations in PPMw
     y = standardIDs .|> x->standards[x][ne]
     y_sigma = standardIDs .|> x->standards[x][ne*"_sigma"]
+    # X-axis of calibration line: measured counts per second
     x = ds[dse][standardrows]
     x_sigma = ds[dse_sigma][standardrows]
 
-    # Add a point at 0,0
+    # Add a point at (0,0) with uncertainty of (1,1)
     push!(y, 0)
     push!(y_sigma, 1)
     push!(x, 0)
     push!(x_sigma, 1)
 
+    # Plot data and calibration line
     h = plot(
         title = ne,
         ylabel="PPM", 
@@ -71,13 +84,13 @@ for elementindex in eachindex(dselements_cps)
         # xscale=:log10,
         # yscale=:log10,
     )
-    scatter!(h, x, y, xerror=x_sigma, yerror=y_sigma, label = "Data")
-    yf = yorkfit(x, x_sigma, y, y_sigma)
-    plot!(h, yf, label="York Fit")
-    savefig(h, "$(ne)")
+    scatter!(h, x, y, xerror=x_sigma, yerror=y_sigma, label = "Data") # plot data with uncertainty
+    yf = yorkfit(x, x_sigma, y, y_sigma)    # York Fit (via Isoplot.jl)
+    plot!(h, yf, label="York Fit")          # plot York Fit
+    savefig(h, "$(ne).pdf")                 # Save as PDF
     display(h)
 
-
+    # Calculate concentrations, with uncertainty, based on CPS for each element
     calc_ppm = Isoplot.line.(yf, ds[dse] .± ds[dse_sigma])
     ds[dse_ppm] .= value.(calc_ppm)
     ds[dse_ppm_sigma] .= stdev.(calc_ppm)
