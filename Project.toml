@@ -1,0 +1,6 @@
+[deps]
+Isoplot = "5adc30d5-9ddf-423c-bb15-ece697bec3ab"
+JSON3 = "0f8b85d8-7281-11e9-16c2-39a750bddbf1"
+Measurements = "eff96d63-e80a-5855-80a2-b1b0885c5ab7"
+Plots = "91a5bcdd-55d7-5caf-9e0b-520d859cae80"
+StatGeochemBase = "61e559cd-58b4-4257-8528-26bb26ff2b9a"
